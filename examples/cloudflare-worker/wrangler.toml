@@ -1,0 +1,16 @@
+# Cloudflare Workers configuration for MCP server
+# Deploy for FREE: 100,000 requests/day included
+
+name = "my-mcp-server"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+# Enable Durable Objects for stateful MCP (free tier available!)
+# Uncomment if you need persistent state:
+# [[durable_objects.bindings]]
+# name = "MCP_STATE"
+# class_name = "McpState"
+
+# [[migrations]]
+# tag = "v1"
+# new_classes = ["McpState"]
